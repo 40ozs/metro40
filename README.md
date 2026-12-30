@@ -1,10 +1,10 @@
 # Privacy Policy for Metronome 40
 
 **Effective date:** December 29, 2026
-**Developer:** Denzel W.
+**Developer:** 40 Oz
 **Privacy contact:** code@40oz.org
 
-This policy covers the Metronome 40 app for iPhone and Android, published by Denzel W..
+This policy covers the Metronome 40 app for iPhone and Android, published by 40 Oz.
 
 ## Summary
 
@@ -68,4 +68,4 @@ If this policy changes, the updated version will be posted on this page with a n
 
 ## Contact
 
-For privacy questions, contact Denzel W. at code@40oz.org.
+For privacy questions, contact 40 Oz at code@40oz.org.
